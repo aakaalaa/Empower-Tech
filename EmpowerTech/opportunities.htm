@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <!-- seo START -->
+    <meta http-equiv="content-type" content="text/html"; charset="utf-8"/>
+    <meta name="description" content="diversity in technology"/>
+    <meta name="author" content="Shankar"/>
+    <meta name="keywords" content="technology, diversity, equity, inclusivity, inclusion"/>
+    <!-- seo START -->
+    
+  <title>Opportunities</title>
+  <link rel ="stylesheet" href="empowertech.css" type="text/css">
+
+  <!--jquery import-->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="https://jqueryui.com/resources/demos/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+  <script>
+    $( function() {
+      $( "#accordion" ).accordion();
+    } );
+    </script>
+
+    <style>
+      
+      /*flowchart styles */
+      .flowchart {
+    display: flex;
+    justify-content: space-around;
+        }
+
+        .box {
+            width: 250px; 
+            height: 150px; 
+            border: 2px solid black; 
+            margin: 10px;
+            text-align: center;
+            transition: all 0.5s ease; ;
+          }
+
+        /*accordion*/
+
+        div#accordion {
+        margin: 10px;
+        margin-left: 50px;
+        }
+        #accordion h3 {
+        font-weight: bold; 
+        color: navy;  }
+
+        ul{margin-left: 20px; margin-right: 20px;}
+  
+    </style> 
+
+    <script type="text/javascript">
+
+        function animateBox(box) {
+            box.style.transform = 'scale(1.1)'; 
+            box.style.backgroundColor = 'lightblue'; 
+            box.style.backgroundimage = 'none';
+            box.style.color = 'white';    
+        }
+
+        function undoAnimateBox(box) {
+            box.style.transform = 'scale(1)'; 
+            box.style.backgroundColor = 'rgb(224, 235, 253)'; 
+            box.style.backgroundimage = 'url(arrows.jpg)';
+
+            
+        }
+
+
+    </script>
+
+
+
+</head>
+<body>
+  <!-- Navigation Menu -->
+  <div id="nav">
+    <a href="index.html">Home</a> |
+    <a href="opportunities.htm">Opportunities</a> |
+    <a href="about-me/index.html">About Me</a> |
+    <a href="site-map.htm">Site Map</a> |
+    <a href="credits.htm">Credits</a>
+</div>
+
+  <!-- Header -->
+  <div id="header-container">
+    <a href="index.html">
+      <img id="header-logo" src="logo.png" alt="EmpowerTech Logo">
+    </a>
+    <h1 id="header-title"></h1>
+        <span class="empower">Empower</span><span class="tech">Tech</span>
+    </h1>
+  </div>
+
+<!-- page content -->
+
+
+
+  <h1>Opportunities in Tech</h1>
+
+
+    <!-- Career Path -->
+    <div class="flowchart">
+        <div class="box" id="box1" onmouseover="animateBox(this)" onmouseout="undoAnimateBox(this)">
+            <a href="https://www.thinkful.com/blog/tech-career-quiz/" target="_blank">
+                <h3>1</h3>
+                <h2>Build Self-Awareness</h2>
+            </a>    
+        </div>
+        <div class="box" id="box2" onmouseover="animateBox(this)" onmouseout="undoAnimateBox(this)">
+            <a href="#opportunities">
+                <h3>2</h3>
+                <h2>Explore Paths</h2>
+            </a>
+        </div>
+        <div class="box" id="box3" onmouseover="animateBox(this)" onmouseout="undoAnimateBox(this)">
+            <a href="#organizations">
+                <h3>3</h3>
+                <h2>Create a Plan</h2>
+            </a>
+        </div>
+        <div class="box" id="box4" onmouseover="animateBox(this)" onmouseout="undoAnimateBox(this)">
+            <a href="https://www.dice.com/" target="_blank">
+                <h3>4</h3>
+                <h2>Take Action</h2>
+            </a>
+        </div>
+    </div>
+    
+
+  <!-- Tech Careers -->
+    <!-- Jquery used: Accordion-->
+    <h2>Tech Career Paths</h2>
+
+        <div id="accordion" >
+            <h3>Software Engineer</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Build and maintain software applications.</p>
+                <p><strong>Role:</strong> Core of tech development.</p>
+            </div>
+            
+            <h3>Data Scientist</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Analyze data to provide actionable insights.</p>
+                <p><strong>Role:</strong> The backbone of data-driven decisions.</p>
+            </div>
+
+            <h3>Data Engineer</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Design and build scalable data pipelines.</p>
+                <p><strong>Role:</strong> The architect of data flow.</p>
+            </div>
+
+            <h3>Product Manager</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Oversee product development from conception to market.</p>
+                <p><strong>Role:</strong> The bridge between tech and business.</p>
+            </div>
+
+            <h3>Cybersecurity Analyst</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Protect organizations from cyber threats.</p>
+                <p><strong>Role:</strong> The guardian of digital assets.</p>
+            </div>
+
+            <h3>UX/UI Designer</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Design the user interface and experience.</p>
+                <p><strong>Role:</strong> The artist of the digital world.</p>
+            </div>
+
+            <h3>DevOps Engineer</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Streamline software development and operation.</p>
+                <p><strong>Role:</strong> The efficiency expert.</p>
+            </div>
+
+            <h3>Cloud Architect</h3>
+            <div>
+                <p><strong>Responsibility:</strong> Design and manage cloud computing architecture.</p>
+                <p><strong>Role:</strong> The builder of scalable solutions.</p>
+            </div>
+        </div>    
+
+  <!-- Organizations -->
+  <div id="organizations"> 
+      <h2>Organizations to Consider Joining</h2>
+      <p>  These organizations have given me a platform to grow, learn, and contribute. The resources and events they offer, such as workshops, scholarhsips, webinars, and career fairs, have been instrumental in my journey. They've equipped me with the skills and confidence to innovate inclusively and make a meaningful impact in tech. I strongly encourage everyone, especially those from underrepresented backgrounds, to explore these organizations. It's not just about career growth; it's about finding your tribe in an industry where you may otherwise feel isolated.</p>
+      <ul>
+        <li><a href="https://anitab.org/" target="_blank">AnitaB.org</a>: Aims to recruit, retain, and advance women in technology, offering events and programs to connect, inspire, and guide women and non-binary people in computing.</li>
+        <li><a href="https://www.blackproductmanagers.com/" target="_blank">Black Product Managers</a>: A community of diverse product leaders passionate about advancing their careers and increasing representation.</li>
+        <li><a href="https://www.blacksis.org/" target="_blank">Black Sisters In Stem</a>: Aims to build the largest talent pipeline of Black college women in STEM.</li>
+        <li><a href="https://www.codepath.org/" target="_blank">CodePath</a>: Provides technical training, career guidance, mentors, and community to college students.</li>
+        <li><a href="https://www.colorstack.org/" target="_blank">ColorStack</a>: Delivers community building, academic support, and career development opportunities to Black & Latinx computer science students.</li>
+        <li><a href="https://www.edlyft.com/" target="_blank">Edlyft</a>: A platform that helps enterprises train college CS students on essential job skills.</li>
+        <li><a href="https://formation.dev/" target="_blank">Formation.dev</a>: A virtual fellowship for ambitious software engineers.</li>
+        <li><a href="https://girlswhocode.com/" target="_blank">Girls Who Code</a>: An international nonprofit organization working to close the gender gap in technology.</li>
+        <li><a href="https://developers.google.com/womentechmakers" target="_blank">Google Women TechMakers</a>: Provides visibility, community, and resources for women in technology.</li>
+        <li><a href="https://mlt.org/" target="_blank">Management Leadership for Tomorrow (MLT)</a>: A national nonprofit transforming the leadership pipelines of organizations.</li>
+        <li><a href="https://www.nsbe.org/" target="_blank">National Society of Black Engineers (NSBE)</a>: One of the largest student-governed organizations in the U.S.</li>
+        <li><a href="https://rewritingthecode.org/" target="_blank">Rewriting The Code</a>: A nonprofit organization that supports college-aged women with a passion for technology.</li>
+        <li><a href="https://swe.org/" target="_blank">Society of Women Engineers (SWE)</a>: A nonprofit organization that empowers women to succeed and advance in the field of engineering.</li>
+        <li><a href="https://www.tribaja.co/" target="_blank">Tribaja</a>: A digital job-matching platform that connects diverse professionals with companies committed to building inclusive teams.</li>
+        <li><a href="https://womenpm.org/" target="_blank">Women in Product</a>: Dedicated to the advancement of women and non-binary people in product management, offering resources, networking opportunities, and career development programs.</li>
+      </ul>
+  </div>
+
+    <hr>
+
+
+   <!-- Scholarships -->
+    <h2> Scholarhsip for Students In Tech </h2>
+    <iframe width="100%" height="500px" src="https://rss.app/embed/v1/wall/S9O6ZF4k3cu5oLxd" frameborder="0">
+    </iframe>
+
+    <footer>
+      <div class="footer-logo">
+        <a href="index.html">
+          <img src="logo.png" alt="EmpowerTech Logo">
+          <div class="empowerTech-title">
+            <span class="empower">Empower</span><span class="tech">Tech</span>
+          </div>
+        </a>
+      </div>
+      <div class="footer-linkedin">
+        <a href="https://www.linkedin.com/in/abimbola-akala/" target="_blank">
+          <img src="linkedin.png" alt="LinkedIn Logo">
+        </a>
+        <p class="connect-text">Connect with me!</p>
+      </div>
+  </footer>
+
+</body>
+</html>

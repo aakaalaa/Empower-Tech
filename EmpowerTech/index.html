@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <!-- seo START -->
+  <meta http-equiv="content-type" content="text/html"; charset="utf-8"/>
+  <meta name="description" content="diversity in technology"/>
+  <meta name="author" content="Abimbola Akala"/>
+  <meta name="keywords" content="technology, diversity, equity, inclusivity, inclusion"/>
+  <!-- seo START -->
+
+
+  <title>EmpowerTech</title>
+  
+  <link rel ="stylesheet" href="empowertech.css" type="text/css"> 
+
+  <style>
+    /* Internal CSS styles for Home page */
+    h1#header {
+        font-size: 40px;
+        text-align: center;
+        margin-top: 0px;
+    }
+
+    img#logo {
+        display: block;
+        margin: 0 auto;
+        margin-top: 7px;
+        margin-bottom: 0px;
+        width: 120px;
+    }
+
+    h2#header {
+        font-style: italic;
+        text-align: right;
+        padding-right: 10px;
+    }
+
+    .empower {
+    color: rgb(1, 1, 55);
+    font-weight: normal;
+    font-size: 70px;
+  }
+  
+  .tech {
+    color: rgb(157, 98, 25);
+    font-weight: bold;
+    font-size: 70px;
+
+  }
+
+    #slideshow-container {
+      width: 100%;
+      position: relative;
+  }
+
+    .slide {
+      display: none; /* Hide all slides initially */
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #333;
+      border-radius: 10px;
+      margin: auto;
+      width: 50%;
+      background-color: beige;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+      .buttons {
+        display: flex;
+        justify-content: center; 
+        align-items: center; 
+        margin-top: 20px; 
+        }
+
+    .buttons button {
+        margin: 0 10px;
+         }
+
+         .stats-header {
+          display: flex;
+          justify-content: space-between; 
+          align-items: center; 
+        }
+
+        .stats-header > div {
+            text-align: center; 
+            flex-grow: 1; 
+            padding-left: 140px;
+        }
+
+        #tr {
+            width: 150px;
+            margin-bottom: 0;
+            padding-bottom: 0;
+            margin-top: 0;
+            padding-top: 0;
+        }
+
+       #yesButton, #noButton, #prev, #next {
+      margin: 5px;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: rgb(206, 235, 245);
+      cursor: pointer;
+      }   
+
+      #yesButton:hover, #noButton:hover {
+        background-color: #aff6b2;
+      }
+
+      /* keyframes for spin and vibrate */
+
+      @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+      }
+
+    @keyframes vibrate {
+        0% { transform: translate(1px, 1px) rotate(0deg); }
+        10% { transform: translate(-1px, -2px) rotate(-1deg); }
+        20% { transform: translate(-3px, 0px) rotate(1deg); }
+        30% { transform: translate(3px, 2px) rotate(0deg); }
+        40% { transform: translate(1px, -1px) rotate(1deg); }
+        50% { transform: translate(-1px, 2px) rotate(-1deg); }
+        60% { transform: translate(-3px, 1px) rotate(0deg); }
+        70% { transform: translate(3px, 1px) rotate(-1deg); }
+        80% { transform: translate(-1px, -1px) rotate(1deg); }
+        90% { transform: translate(1px, 2px) rotate(0deg); }
+        100% { transform: translate(1px, -2px) rotate(-1deg); }
+      }
+
+
+
+  
+
+  </style>
+
+<script type="text/javascript"> 
+
+  /* for the yes/no buttons */ 
+
+    function welcome(response) {
+        if (response === 'yes') {
+            alert("You've come to the right place!");
+            spinLogo();
+            vibrateText();
+        } else if (response === 'notQuite') {
+            alert("No worries! Anyone can benefit from EmpowerTech!");
+        }
+    }
+
+    function spinLogo() {
+        var logo = document.getElementById('logo');
+        logo.style.animation = 'spin 2s linear 2';
+    }
+
+    function vibrateText() {
+        var headerText = document.getElementById('header');
+        headerText.style.animation = 'vibrate 0.1s linear 10';
+    }
+
+
+  /* for inclusion innovation text */
+  function wordBounce() {
+    var paragraph = document.getElementById("3");
+    paragraph.style.fontFamily = "sans-serif";
+    paragraph.style.color = "navy";
+    paragraph.style.fontSize = "24px";
+    paragraph.style.animation = "bounce 0.5s infinite"; 
+  }
+
+  function wordBounceReturn() {
+    var paragraph = document.getElementById("3");
+    paragraph.style.fontFamily = "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif";
+    paragraph.style.color = "black";
+    paragraph.style.fontSize = "16px";
+    paragraph.style.animation = "none"; 
+  }
+
+/* for slideshow */
+
+  window.onload = function() {
+    var currentSlideIndex = 0;
+    var slides = document.getElementsByClassName("slide");
+
+    function showSlide(index) {
+        if (index >= slides.length) index = 0;
+        if (index < 0) index = slides.length - 1;
+        for (var i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";  
+        }
+        slides[index].style.display = "block";
+    }
+
+    document.getElementById("prev").onclick = function() {
+        currentSlideIndex--;
+        showSlide(currentSlideIndex);
+    };
+
+    document.getElementById("next").onclick = function() {
+        currentSlideIndex++;
+        showSlide(currentSlideIndex);
+    };
+
+    // Initialize the first slide
+    showSlide(currentSlideIndex);
+}
+
+
+</script>
+
+</head>
+
+<body>
+
+  <!-- Navigation Menu -->
+    <div id="nav">
+        <a href="index.html">Home</a> |
+        <a href="opportunities.htm">Opportunities</a> | <!-- Jquery Used -->
+        <a href="about-me/index.html">About Me</a> | <!-- Jquery Used ON THE CONTACT ME page, which is a subpage of the About Me Page-->
+        <a href="site-map.htm">Site Map</a> |
+        <a href="credits.htm">Credits</a>
+
+    </div>
+    <!--header-->
+    <div>
+        <img id="logo" src="logo.png" alt="EmpowerTech Logo"> 
+        <h1 id="header"> <span class="empower">Empower</span><span class="tech">Tech</span> </h1>
+        <h2 id="header"> Empowering Tomorrow's Tech Leaders for an inclusive future</h2>
+    </div>
+
+
+
+    <hr>
+
+    <p id="1"> Are you a university student intrigued by the ever-evolving world of technology but unsure where to start? </p>
+
+    <div class="buttons">
+      <button id=yesButton onclick="welcome('yes')">Yes!</button>
+      <button id=noButton onclick="welcome('notQuite')">Not Quite</button>
+    </div>
+        
+    <p id="2">EmpowerTech is your go-to hub for all things tech, specifically tailored for women and members of racial minorities. </p>
+
+    <!--JavaScript is used to change the text -->
+    <div style="display: flex; justify-content: center;">
+      <p id="3" onmouseover="wordBounce()" onmouseout="wordBounceReturn()" style="text-align: center; font-weight: bold; background-color: #dcf5e4; border: 1px solid black; padding: 10px; width: 500px;"> Inclusivity is important in innovation. </p>
+    </div>
+    <!--JavaScript end -->
+
+    <p id="4"> In a world where technology is rapidly shaping our lives, it's crucial that the people behind these innovations represent the diversity of those affected by them. That's where EmpowerTech comes in. </p> 
+
+    <p id="5"> We aim to level the playing field by providing resources, opportunities, and a supportive community for those traditionally underrepresented in tech. We're not just a website; we're a movement committed to making the tech industry more inclusive and equitable. So, whether you're looking for scholarships, internships, or just some inspiration, EmpowerTech is your one-stop-shop. </p>
+
+    <!-- Embeded YouTube Video -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/-178QG5bN-U?si=cYxMW3RIIiDhnLN2"
+     title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+    </iframe>
+
+    <hr>
+
+    <!--Diversity In Tech Stats-->
+        <!--Javascript SlideShow-->
+
+        <hr>
+
+        <div class="stats-header">
+          <div>
+              <h2 style="margin-bottom: 0; padding-bottom: 0; margin: auto;">Some Interesting Statistics on</h2>
+              <h1 style="margin-top: 0; padding-top: 0; margin: auto;">Diversity in Tech</h1>
+          </div>
+          <a href="https://techreport.com/statistics/diversity-in-high-tech-statistics/" target="_blank">
+              <img id="tr" src="tech-report.png" alt="Tech Report Logo">
+          </a>
+      </div>
+      
+        
+        <!-- Slideshow content -->        
+
+      <div id="slideshow-container">
+          <div class="slide" style="display: block;">
+              <p><strong style="color: blue;">62%</strong> of the labor force in the tech sector comprises white people.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>White job applicants were offered an average pay of <strong style="color: blue;">$144,000</strong>, while black job applicants received <strong style="color: blue;">$134,000</strong> for the same position.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Women candidates receive <strong style="color: blue;">30%</strong> fewer callbacks than men do.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Men hold <strong style="color: blue;">73.3%</strong> of tech jobs.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Men hold <strong style="color: blue;">79%</strong> of executive tech roles in terms of leadership.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p><strong style="color: blue;">59%</strong> of the time, men were paid more than their female peers in similar positions.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Women from marginalized groups struggle to enter roles in the computing industry, holding only <strong style="color: blue;">25%</strong> of computing-related jobs.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Women are still paid less than male colleagues in the workplace, earning only <strong style="color: blue;">82%</strong> of what men did in 2022.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Black and Hispanic women in STEM fields make the least income overall, with only <strong style="color: blue;">4%</strong> representation.</p>
+          </div>
+          <div class="slide" style="display: none;">
+              <p>Facebook increased the number of black women they hired by <strong style="color: blue;">25%</strong> over the past five years.</p>
+          </div>
+      </div>
+      
+      <div class="buttons">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+      </div>
+
+
+      <p></p>
+      <p></p>
+
+
+    <footer>
+        <div class="footer-logo">
+          <a href="index.html">
+            <img src="logo.png" alt="EmpowerTech Logo">
+            <div class="empowerTech-title">
+              <span class="empower">Empower</span><span class="tech">Tech</span>
+            </div>
+          </a>
+        </div>
+        <div class="footer-linkedin">
+          <a href="https://www.linkedin.com/in/abimbola-akala/" target="_blank">
+            <img src="linkedin.png" alt="LinkedIn Logo">
+          </a>
+          <p class="connect-text">Connect with me!</p>
+        </div>
+    </footer>
+  </body>
